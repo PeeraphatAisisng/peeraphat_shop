@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Peeraphat Shop — Roblox Shop</title>
+    <meta name="description" content="Peeraphat Shop — ร้านขาย Game Pass บัญชี ไอเท็ม Roblox ราคาดี ส่งไว" />
+    <link rel="icon" href="/logo.png" type="image/png" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body data-layout="shop">
+    <div class="overlay" data-overlay></div>
+
+    <header class="site-header">
+      <a href="/" class="site-logo" data-link aria-label="Peeraphat Shop">
+        <img class="logo-img" src="/logo.png" alt="Peeraphat Shop" width="200" height="56" decoding="async" />
+      </a>
+      <nav class="site-nav">
+        <a href="/" data-link data-nav-link>หน้าแรก</a>
+        <a href="/products" data-link data-nav-link>สินค้าทั้งหมด</a>
+        <a href="/wallet" data-link data-nav-link>เติมเงิน</a>
+      </nav>
+      <div class="site-actions">
+        <label class="search-pill">
+          <span data-icon="search" data-icon-size="18"></span>
+          <input data-search-input type="search" placeholder="ค้นหาสินค้า" />
+        </label>
+        <button type="button" class="btn-text btn-icon btn-cart-header" data-open-cart>
+          <span data-icon="cartBold" data-icon-size="22" data-icon-class="icon-cart"></span>
+          <span>ตะกร้า <b data-cart-badge>0</b></span>
+        </button>
+        <div class="auth-slot" data-auth-slot></div>
+        <a href="/checkout" class="btn-yellow btn-order" data-link>สั่งซื้อ</a>
+      </div>
+    </header>
+
+    <div class="page-wrap" data-shop-chrome>
+      <main class="page-outlet" data-page-outlet></main>
+      <footer class="site-footer">
+        <span>© 2026 Peeraphat Shop</span>
+      </footer>
+    </div>
+
+    <main class="admin-shell is-hidden" data-admin-chrome>
+      <div class="page-outlet" data-page-outlet-admin></div>
+    </main>
+
+    <a href="#" class="float-contact" data-contact>
+      <span data-icon="message" data-icon-size="18"></span>
+      ติดต่อแอดมิน
+    </a>
+
+    <aside class="cart-drawer" data-cart-drawer>
+      <div class="cart-head">
+        <h3>ตะกร้า</h3>
+        <button type="button" class="btn-text" data-close-cart>ปิด</button>
+      </div>
+      <div class="cart-list" data-cart-items></div>
+      <div class="cart-summary">
+        <div><span>รวม</span><strong data-cart-subtotal>฿0</strong></div>
+        <div class="cart-savings is-hidden" data-cart-savings></div>
+        <div class="cart-total-row"><span>ยอดชำระ</span><strong data-cart-total>฿0</strong></div>
+      </div>
+      <button class="btn-yellow full" type="button" data-cart-checkout>ไปชำระเงิน</button>
+    </aside>
+
+    <script type="module" src="/src/scripts/main.js"></script>
+  </body>
+</html>
